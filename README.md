@@ -26,7 +26,7 @@ minikube service hello-minikube
 
 kubectl port-forward service/hello-minikube 7080:8080
 
-# Sample-1 (NodePort)
+# (NodePort)
 
 kubectl create deployment my-dep --image=nginx
 
@@ -36,7 +36,7 @@ minikube service my-svc
 
 kubectl port-forward service/hello-minikube 7080:80
 
-# Sample-2 (ClusterIP)
+# (ClusterIP)
 
 kubectl create deployment my-dep --image=nginx
 
@@ -45,6 +45,12 @@ kubectl expose deployment my-dep --type=ClusterIP --port=80 --name=my-svc
 minikube service my-svc
 
 kubectl port-forward service/hello-minikube 7080:80
+
+# Load Balancer
+
+kubectl create deployment my-dep --image=nginx
+
+kubectl expose deployment balanced --type=LoadBalancer --port=80
 
 # Delete Minikube Cluster
 
