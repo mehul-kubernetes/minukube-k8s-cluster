@@ -28,7 +28,7 @@ kubectl port-forward service/hello-minikube 7080:8080
 
 # Sample-2
 
-kubectl create deployment my-dep --image=ngnix
+kubectl create deployment my-dep --image=nginx
 
 kubectl expose deployment my-dep --type=NodePort --port=80 --name=my-svc
 
