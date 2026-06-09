@@ -56,7 +56,9 @@ kubectl expose deployment my-dep --type=ClusterIP --port=80 --name=my-svc
 
 minikube service my-svc
 
-kubectl get svc 
+kubectl get svc (check cluster ip)
+
+http://clusterip:port
 
 kubectl port-forward service/hello-minikube 7080:80
 
