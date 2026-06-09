@@ -56,7 +56,7 @@ minikube tunnel (run it in onother window)
 
 kubectl get svc (check external ip)
 
-http://external ip:port
+http://externalip:port
 
 # Delete Minikube Cluster
 
