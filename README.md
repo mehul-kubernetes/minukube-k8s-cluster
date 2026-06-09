@@ -50,7 +50,7 @@ kubectl port-forward service/hello-minikube 7080:80
 
 kubectl create deployment my-dep --image=nginx
 
-kubectl expose deployment balanced --type=LoadBalancer --port=80
+kubectl expose deployment my-dep --type=LoadBalancer --port=80
 
 # Delete Minikube Cluster
 
