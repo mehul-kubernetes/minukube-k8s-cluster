@@ -26,7 +26,7 @@ kubectl get svc (check node port)
 
 kubectl get node (check node ip)
 
-http://
+http://nodeip:nordport
 
 minikube service hello-minikube
 
