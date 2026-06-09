@@ -1,4 +1,4 @@
-# minukube-c8s-cluster (Windows)
+# minukube-c8s-cluster (windows)
 
 
 Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All
