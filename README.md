@@ -26,7 +26,7 @@ minikube service hello-minikube
 
 kubectl port-forward service/hello-minikube 7080:8080
 
-# (NodePort)
+# NodePort
 
 kubectl create deployment my-dep --image=nginx
 
@@ -36,7 +36,7 @@ minikube service my-svc
 
 kubectl port-forward service/hello-minikube 7080:80
 
-# (ClusterIP)
+# ClusterIP
 
 kubectl create deployment my-dep --image=nginx
 
