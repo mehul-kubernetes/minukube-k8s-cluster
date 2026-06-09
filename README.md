@@ -16,7 +16,7 @@ minikube dashboard
 
 # 2) Pod & Service Creation
 
-# Sample-1 (NodePort)
+# Default Minikube (NodePort)
 
 kubectl create deployment hello-minikube --image=kicbase/echo-server:1.0
 
@@ -26,11 +26,21 @@ minikube service hello-minikube
 
 kubectl port-forward service/hello-minikube 7080:8080
 
-# Sample-2 (NodePort)
+# Sample-1 (NodePort)
 
 kubectl create deployment my-dep --image=nginx
 
 kubectl expose deployment my-dep --type=NodePort --port=80 --name=my-svc
+
+minikube service my-svc
+
+kubectl port-forward service/hello-minikube 7080:80
+
+# Sample-2 (ClusterIP)
+
+kubectl create deployment my-dep --image=nginx
+
+kubectl expose deployment my-dep --type=ClusterIP --port=80 --name=my-svc
 
 minikube service my-svc
 
