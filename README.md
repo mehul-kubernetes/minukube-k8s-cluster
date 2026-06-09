@@ -54,8 +54,9 @@ kubectl expose deployment my-dep --type=LoadBalancer --port=80 --name=my-svc
 
 minikube tunnel (run it in onother window)
 
+kubectl get svc (check external ip)
 
-
+http://external ip:port
 
 # Delete Minikube Cluster
 
