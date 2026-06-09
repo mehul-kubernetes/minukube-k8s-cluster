@@ -2,6 +2,8 @@
 
 # 1) Installation
 
+cmd run as administrator
+
 Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V -All
 
 minikube start --driver=hyperv
