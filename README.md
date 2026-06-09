@@ -30,6 +30,11 @@ kubectl create deployment my-dep --image=ngnix
 
 kubectl expose deployment my-dep --type=NodePort --port=80 --name=my-svc
 
+# Delete Minikube Cluster
+
+minikube delete --all
+
+
 minikube service my-svc
 
 kubectl port-forward service/hello-minikube 7080:80
