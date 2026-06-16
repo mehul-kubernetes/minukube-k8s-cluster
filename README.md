@@ -22,9 +22,9 @@ kubectl create deployment hello-minikube --image=kicbase/echo-server:1.0
 
 kubectl expose deployment hello-minikube --type=NodePort --port=8080 --name=my-svc
 
-kubectl get svc (check node port)
+kubectl get svc -o wide (check node port)
 
-kubectl get node (check node ip)
+kubectl get node -o wide (check node ip)
 
 http://nodeip:nordport
 
@@ -36,9 +36,9 @@ kubectl create deployment my-dep --image=nginx
 
 kubectl expose deployment my-dep --type=NodePort --port=80 --name=my-svc
 
-kubectl get svc (check node port)
+kubectl get svc -o wide (check node port)
 
-kubectl get node (check node ip)
+kubectl get node -o wide (check node ip)
 
 http://nodeip:nordport
 
@@ -50,7 +50,7 @@ kubectl create deployment my-dep --image=nginx
 
 kubectl expose deployment my-dep --type=ClusterIP --port=80 --name=my-svc
 
-kubectl get svc (check cluster ip)
+kubectl get svc -o wide (check cluster ip)
 
 http://clusterip:port
 
@@ -64,7 +64,7 @@ kubectl expose deployment my-dep --type=LoadBalancer --port=80 --name=my-svc
 
 minikube tunnel (run it in onother window)
 
-kubectl get svc (check external ip)
+kubectl get svc -o wide (check external ip)
 
 http://externalip:port
 
